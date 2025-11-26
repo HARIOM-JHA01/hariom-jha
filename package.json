@@ -1,0 +1,30 @@
+{
+  "name": "hariom-jha",
+  "version": "1.0.0",
+  "description": "resume in console",
+  "keywords": [
+    "resume"
+  ],
+  "homepage": "https://github.com/HARIOM-JHA01/hariom-jha#readme",
+  "bugs": {
+    "url": "https://github.com/HARIOM-JHA01/hariom-jha/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HARIOM-JHA01/hariom-jha.git"
+  },
+  "license": "MIT",
+  "author": "HARIOM-JHA01",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "hariom-jha": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "boxen": "^7.0.0",
+    "chalk": "^5.0.0"
+  }
+}
